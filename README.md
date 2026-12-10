@@ -2,13 +2,9 @@
 
 # 전수빈 · Safety & EHS Portfolio
 
-**안전·소방 업무에서 필요한 정보를 정리하고, 직접 써볼 수 있는 웹앱으로 구체화합니다.**
+**현장에서 확인한 법규와 점검 결과가 다음 조치까지 이어지도록 웹앱을 만듭니다.**
 
-소방공학을 전공하고 제조업 환경안전 업무를 경험했습니다. 사업장별 법규 확인과 소방점검 기록을 주제로, 업무의 요구사항과 화면 흐름을 기획하고 생성형 AI와 협업해 Python·Streamlit 프로토타입을 만들고 있습니다.
-
-![Safety and EHS](https://img.shields.io/badge/Focus-Safety%20%26%20EHS-087F8C?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+소방공학을 전공하고 제조업 환경안전 업무를 경험했습니다. 사업장마다 확인해야 할 법규가 다르고, 점검 기록을 취합해도 이상 설비의 위치를 다시 찾아야 하는 불편에서 두 프로젝트를 시작했습니다.
 
 ## 직접 살펴보기
 
@@ -26,19 +22,18 @@
 
 [![가상 공장 신축 현장의 법규 검토 화면](https://raw.githubusercontent.com/Safety-Bin/ehs-system/main/ehs-demo.jpg)](https://ehs-system-dpxks.streamlit.app/)
 
-### 02 · QR 활용 소화기 점검 프로토타입
+### 02 · QR 소방설비 점검
 
-**현장 점검 입력 → 이상 항목 구분 → 관리자 화면 확인 → Excel 내보내기**
+**현장 QR 점검 → 이상 기록 확인 → 도면에서 설비 찾기 → 조치 기록**
 
-소화기에 부착한 QR 링크로 점검 화면을 여는 사용 장면을 기획했습니다. 현재는 공정·관리번호를 직접 입력하며, 한 브라우저 세션에서 점검자와 관리자의 화면 흐름을 체험할 수 있습니다.
+소화기·옥내소화전 QR을 찍으면 해당 설비 점검표가 열립니다. 관리자 데모에서는 이상 기록과 설비 위치를 확인하고, 가상 도면 업로드·핀 편집과 A4 QR 라벨 출력도 체험할 수 있습니다.
 
-- 소화기 외관·호스·압력 상태와 특이사항 입력
-- 외관 불량 또는 압력 이상 기록을 별도 표로 확인
-- 점검 이력 조회와 Excel 다운로드
+- **직접 수행** · 사용 흐름 기획, 설비별 점검 항목 설계, 실제 휴대폰 QR 접속·제출 테스트
+- **AI 협업** · 웹 화면과 도면 인식·저장, QR·PDF 구현, Firebase Hosting 배포와 브라우저 검증
 
-**[웹앱 체험하기 ↗](https://smart-qr-system-runmm.streamlit.app/) · [코드와 기획 내용](https://github.com/Safety-Bin/smart-QR-system)**
+**[공개 앱 체험하기 ↗](https://safetybin-fire-qr.web.app/) · [코드와 기획 내용](https://github.com/Safety-Bin/smart-QR-system#readme)**
 
-[![가상 소화기 점검 기록의 이상 항목 조회 화면](https://raw.githubusercontent.com/Safety-Bin/smart-QR-system/main/qr-demo.jpg)](https://smart-qr-system-runmm.streamlit.app/)
+[![QR 소방설비 점검 공개 앱의 가상 조립공장 도면과 모바일 체험 QR](https://raw.githubusercontent.com/Safety-Bin/smart-QR-system/main/docs/public-app.webp)](https://safetybin-fire-qr.web.app/)
 
 ## 프로젝트에서 맡은 일
 
